@@ -1,1 +1,1 @@
-Welcome to the rism-websites wiki!
+Welcome to the rism.info wiki!
